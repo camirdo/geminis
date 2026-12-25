@@ -11,8 +11,8 @@
 .video-section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:32px;gap:24px}
 .video-section-head .eyebrow{margin:0}
 .video-section-head h2{font:400 clamp(38px,5vw,64px)/1 'Playfair Display',serif;letter-spacing:-.04em;margin:0}
-.video-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}
-.video-gallery .video-tile{width:100%}
+.video-gallery{display:block;columns:3 280px;column-gap:14px}
+.video-gallery .video-tile{display:inline-block;width:100%;margin:0 0 14px;break-inside:avoid;vertical-align:top}
 .video-gallery .video-link img{aspect-ratio:16/9;object-fit:cover}
 .video-gallery .video-link.short img{aspect-ratio:9/16;object-fit:cover}
-@media(max-width:700px){.video-section{margin-top:70px}.video-section-head{display:block}.video-section-head h2{margin-top:16px}.video-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.video-gallery .video-link.short{max-width:none;margin-inline:auto}}
+@media(max-width:700px){.video-section{margin-top:70px}.video-section-head{display:block}.video-section-head h2{margin-top:16px}.video-gallery{columns:2 145px;column-gap:8px}.video-gallery .video-tile{margin-bottom:8px}.video-gallery .video-link.short{max-width:none;margin-inline:0}}
