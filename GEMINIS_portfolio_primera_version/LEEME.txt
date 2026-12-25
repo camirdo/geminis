@@ -1,0 +1,18 @@
+GEMINIS — FOTO & VIDEO
+
+Sitio de una sola página en español.
+
+ARCHIVOS
+- index.html: página principal
+- styles.css: estilos adaptables a móvil y escritorio
+- assets/images/: fotografías optimizadas y miniaturas de video
+
+VIDEOS
+Los dos videos recibidos no se copiaron al sitio porque son archivos pesados. Para reproducirlos integrados en la galería, subirlos como videos No listados a YouTube (o Vimeo) y reemplazar los dos bloques .video-tile por iframes con sus IDs.
+
+PUBLICACIÓN GRATUITA
+Se puede publicar con GitHub Pages creando un repositorio público, subiendo el contenido de esta carpeta y activando Settings > Pages > Deploy from a branch > main / root.
+
+CONTACTO
+WhatsApp: https://wa.me/5491140699935
+Email: camirdo@gmail.com
