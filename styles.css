@@ -37,3 +37,27 @@
     padding-bottom:5px;
   }
 }
+
+/* Encabezado móvil: evitar que marca, ubicación y contacto compitan */
+@media(max-width:700px){
+  .topline{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    justify-content:flex-start;
+    gap:7px;
+    width:100%;
+  }
+  .topline span:first-child{
+    font-size:12px;
+    line-height:1.2;
+    letter-spacing:.24em;
+  }
+  .topline span:last-child{
+    font-size:7px;
+    line-height:1.3;
+    letter-spacing:.14em;
+    text-align:left;
+  }
+  .hero-contact{display:none}
+}
